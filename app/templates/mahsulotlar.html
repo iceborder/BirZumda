@@ -1,0 +1,60 @@
+
+
+{% extends 'base.html' %}
+
+{% block title %} Mahsulotlar{% endblock title %}
+
+{% block content %}
+        <main class="page-section">
+    <div class="container">
+        <div class="section-title"><h1>Mahsulotlar</h1><p>Barcha maishiy texnika va elektronika bir joyda</p><div class="line"></div></div>
+        <div class="shop-layout">
+            <aside class="shop-sidebar">
+                <div class="filter-group"><h4>Toifalar</h4><ul class="filter-list"><li><label><input type="radio" checked> Barchasi</label></li><li><label><input type="radio"> Smartfonlar</label></li><li><label><input type="radio"> Noutbuklar</label></li><li><label><input type="radio"> Televizorlar</label></li><li><label><input type="radio"> Maishiy texnika</label></li></ul></div>
+                <div class="filter-group"><h4>Brendlar</h4><ul class="filter-list"><li><label><input type="checkbox"> Apple</label></li><li><label><input type="checkbox"> Samsung</label></li><li><label><input type="checkbox"> LG</label></li><li><label><input type="checkbox"> Xiaomi</label></li></ul></div>
+            </aside>
+            <div class="shop-main">
+                <form class="shop-header"><div class="shop-search"><i class="fa-solid fa-search" style="color: var(--text-gray);"></i><input type="text" placeholder="Model yoki nomini kiriting..."></div><div class="shop-sort"><select><option>Ommabopligi</option><option>Arzonlari oldin</option><option>Qimmatlari oldin</option><option>Yangilari</option></select></div><button type="submit" class="btn btn-primary">Filtrlash</button></form>
+
+<div class="product-grid">
+    <div class="product-card">
+        <div class="badge">Aksiya</div>
+        <a href="mahsulot-detail.html" class="product-img"><img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=800&q=80" alt="iPhone 15 Pro Max"></a>
+        <div class="product-info"><div class="product-category">Smartfonlar</div><h3 class="product-title"><a href="mahsulot-detail.html">iPhone 15 Pro Max</a></h3><div class="product-price-row"><div class="price-box"><span class="old-price">13 499 000 so'm</span><span class="price">12 999 000 so'm</span></div><a href="savatcha.html" class="add-cart-btn"><i class="fa-solid fa-cart-plus"></i></a></div><a href="mahsulot-detail.html" class="btn btn-outline" style="margin-top:14px;width:100%;">Batafsil</a></div>
+    </div>
+    <div class="product-card">
+        <div class="badge">Yangi</div>
+        <a href="mahsulot-detail.html" class="product-img"><img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=800&q=80" alt="Samsung Galaxy S24 Ultra"></a>
+        <div class="product-info"><div class="product-category">Smartfonlar</div><h3 class="product-title"><a href="mahsulot-detail.html">Samsung Galaxy S24 Ultra</a></h3><div class="product-price-row"><div class="price-box"><span class="price">11 799 000 so'm</span></div><a href="savatcha.html" class="add-cart-btn"><i class="fa-solid fa-cart-plus"></i></a></div><a href="mahsulot-detail.html" class="btn btn-outline" style="margin-top:14px;width:100%;">Batafsil</a></div>
+    </div>
+    <div class="product-card">
+        <div class="badge">TOP</div>
+        <a href="mahsulot-detail.html" class="product-img"><img src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="MacBook Air M3"></a>
+        <div class="product-info"><div class="product-category">Noutbuklar</div><h3 class="product-title"><a href="mahsulot-detail.html">MacBook Air M3 13"</a></h3><div class="product-price-row"><div class="price-box"><span class="old-price">16 200 000 so'm</span><span class="price">15 499 000 so'm</span></div><a href="savatcha.html" class="add-cart-btn"><i class="fa-solid fa-cart-plus"></i></a></div><a href="mahsulot-detail.html" class="btn btn-outline" style="margin-top:14px;width:100%;">Batafsil</a></div>
+    </div>
+</div>
+
+<div class="product-grid">
+    <div class="product-card">
+        <a href="mahsulot-detail.html" class="product-img"><img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80" alt="LG OLED evo"></a>
+        <div class="product-info"><div class="product-category">Televizorlar</div><h3 class="product-title"><a href="mahsulot-detail.html">LG OLED evo 55"</a></h3><div class="product-price-row"><div class="price-box"><span class="price">14 299 000 so'm</span></div><a href="savatcha.html" class="add-cart-btn"><i class="fa-solid fa-cart-plus"></i></a></div><a href="mahsulot-detail.html" class="btn btn-outline" style="margin-top:14px;width:100%;">Batafsil</a></div>
+    </div>
+    <div class="product-card">
+        <div class="badge">Chegirma</div>
+        <a href="mahsulot-detail.html" class="product-img"><img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=80" alt="Dyson V15"></a>
+        <div class="product-info"><div class="product-category">Maishiy texnika</div><h3 class="product-title"><a href="mahsulot-detail.html">Dyson V15 Detect</a></h3><div class="product-price-row"><div class="price-box"><span class="old-price">9 850 000 so'm</span><span class="price">8 999 000 so'm</span></div><a href="savatcha.html" class="add-cart-btn"><i class="fa-solid fa-cart-plus"></i></a></div><a href="mahsulot-detail.html" class="btn btn-outline" style="margin-top:14px;width:100%;">Batafsil</a></div>
+    </div>
+    <div class="product-card">
+        <div class="badge">Yangi</div>
+        <a href="mahsulot-detail.html" class="product-img"><img src="https://images.unsplash.com/photo-1585515656973-2116c0c7c184?auto=format&fit=crop&w=900&q=80" alt="Xiaomi Air Fryer"></a>
+        <div class="product-info"><div class="product-category">Oshxona texnikasi</div><h3 class="product-title"><a href="mahsulot-detail.html">Xiaomi Smart Air Fryer</a></h3><div class="product-price-row"><div class="price-box"><span class="price">1 249 000 so'm</span></div><a href="savatcha.html" class="add-cart-btn"><i class="fa-solid fa-cart-plus"></i></a></div><a href="mahsulot-detail.html" class="btn btn-outline" style="margin-top:14px;width:100%;">Batafsil</a></div>
+    </div>
+</div>
+
+                <div class="pagination"><a class="page-btn active" href="#">1</a><a class="page-btn" href="#">2</a><a class="page-btn" href="#">3</a><a class="page-btn" href="#">&raquo;</a></div>
+            </div>
+        </div>
+    </div>
+</main>
+
+{% endblock content %}

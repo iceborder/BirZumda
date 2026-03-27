@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block title %} Bosh sahifa {% endblock title %}
+
+{% block content %}
+    <main class="page-section">
+        <div class="container">
+            <div class="section-title"><h1>Texnologiyalar Olami</h1>
+                <p>Texnika tanlash bo'yicha foydali maslahatlar va yangiliklar</p>
+                <div class="line"></div>
+            </div>
+            <div class="blog-grid">
+                {% for product in Product %}
+                <article class="blog-card"><a href="{% url 'blogdetail' %}" class="blog-img"><img
+
+                            src="{{ product.image.url }}"
+                            alt="smartfon"></a>
+                            <div class="blog-content">
+                                <div class="blog-meta"><span><i
+                                        class="fa-solid fa-calendar-day"></i> 12 Mart, 2026</span><span
+                                        style="color:var(--text-gray)"><i
+                                        class="fa-solid fa-user-edit"></i> Admin</span></div>
+                                <h3 class="blog-title"><a href="blog-detail.html">{{ product.title }}</a></h3>
+                                <p class="blog-desc">{{ product.text }}</p><a href="blog-detail.html" class="read-more">O'qishni
+                                davom ettirish <i
+                                        class="fa-solid fa-arrow-right"></i></a></div>
+                </article>
+                {% endfor %}
+            </div>
+            <div class="pagination"><a class="page-btn active" href="#">1</a><a class="page-btn" href="#">2</a><a
+                    class="page-btn" href="#">&raquo;</a></div>
+        </div>
+    </main>
+
+{% endblock content %}
